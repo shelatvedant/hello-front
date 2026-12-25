@@ -1,0 +1,9 @@
+main {
+  margin-top: 20vh;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.erreur {
+  color: #b00020;
+}
